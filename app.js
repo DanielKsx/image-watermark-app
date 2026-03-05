@@ -68,7 +68,7 @@ const editImage = async function (inputFile, outputFile, operation) {
   }
   catch (error) {
     console.log('Something went wrong... Try again!');
-    startApp();
+    startApp(); s
   }
 };
 
@@ -101,7 +101,7 @@ const startApp = async () => {
     message: 'What file do you want to mark?',
     default: 'test.jpg',
   }]);
-  
+
   const editAnswer = await inquirer.prompt([{
     name: 'edit',
     type: 'confirm',
