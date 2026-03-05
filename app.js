@@ -68,7 +68,7 @@ const editImage = async function (inputFile, outputFile, operation) {
   }
   catch (error) {
     console.log('Something went wrong... Try again!');
-    startApp(); s
+    startApp();
   }
 };
 
